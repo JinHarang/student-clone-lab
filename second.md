@@ -42,8 +42,8 @@
   - [x] 확인 문제 5개 풀기.
 
 
-1 나의 첫 Markdown 문서
-2 오늘부터 Markdown을 연습합니다.
+1. 나의 첫 Markdown 문서
+2. 오늘부터 Markdown을 연습합니다.
 
 ---
 ```python
